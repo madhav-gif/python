@@ -1,0 +1,27 @@
+krmadhav312@gmail.com,Ramayana@620,Madhav kumar,22,Student,BCA
+
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,Student,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,Teacher,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,Teacher,BCA
+madhav@345,123@abc,25,Rakesh,Teacher,CSE
+krmsbb@gmail.com,shshug11@@,23,rahul,Student,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,Student,BCA
+abc@example.com,6ca13d52ca70c883e0f0bb101e425a89e8624de51db2d2392593af6a84118090,22,Madhav kumar,student,BCA
+krmadhav312@gmail.com,b35d460852be55f5a1378ebe999ba6a9522241d02c0868de0df9e6357237105e,22,Madhav Kumar,student,BCA
+abc@123,6ca13d52ca70c883e0f0bb101e425a89e8624de51db2d2392593af6a84118090,25,Aditi Verma,teacher,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,<built-in method lower of str object at 0x000001D959153900>,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,teacher,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,<built-in method lower of str object at 0x000001B199BC38D0>,BCA
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,teacher,BCA
+teacher@example.com,teach@123,27,Mr Komalpreet singh,teacher,BCA
+abc@gmail.com,123@abc,45,Jethalal,teacher,BCA
+sanjay@123,123@sanjay,54,Sanjay kumar,teacher,BCA
+sujit@123,123@sujit,22,Sujit kumar,teacher,cse
+ram@123,123@ram,23,Ram,student,PHY
+sdfsd@gmail.com,Ks@123,23,Dfs fsdf,student,cse
+krmadhav312@gmail.com,Ramayana@620,22,Madhav kumar,student,bca
+aadu@123,123@aadu,23,Aditi verma,student,cse
+sir@123,123@sir,26,Komalpreet brar,admin,cse
+teacher@123,12@teacher,27,Teach,teacher,b.tech
+aadu@123,123@aadu,25,Aditi verma,teacher,bca
+student@123,123@student,22,Student,student,cse

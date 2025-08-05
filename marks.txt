@@ -1,0 +1,8 @@
+krmadhav312@gmail.com,Maths,78
+krmadhav312@gmail.com,maths,55
+krmadhav312@gmail.com,science,89
+krmadhav312@gmail.com,physics,98
+ram@123,sanskrit,90
+krmadhav312@gmail.com,Maths,44,sciencde,55
+krmadhav312@gmail.com,Maths,99,Science,100
+student@123,Maths,65,Science,43
